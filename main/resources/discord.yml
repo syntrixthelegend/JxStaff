@@ -1,0 +1,92 @@
+url: ""
+
+ban:
+  enabled: false
+  color: "#FF3333"
+  title:
+    text: "Player Banned (#%id%)"
+  fields:
+    "1": { inline: true, name: "Player", value: "%player%" }
+    "2": { inline: true, name: "Staff", value: "%staff%" }
+    "3": { inline: true, name: "Duration", value: "%duration%" }
+    "4": { inline: false, name: "Reason", value: "%reason%" }
+
+mute:
+  enabled: false
+  color: "#FFAA00"
+  title:
+    text: "Player Muted (#%id%)"
+  fields:
+    "1": { inline: true, name: "Player", value: "%player%" }
+    "2": { inline: true, name: "Staff", value: "%staff%" }
+    "3": { inline: true, name: "Duration", value: "%duration%" }
+    "4": { inline: false, name: "Reason", value: "%reason%" }
+
+kick:
+  enabled: false
+  color: "#FF6600"
+  title:
+    text: "Player Kicked (#%id%)"
+  fields:
+    "1": { inline: true, name: "Player", value: "%player%" }
+    "2": { inline: true, name: "Staff", value: "%staff%" }
+    "3": { inline: false, name: "Reason", value: "%reason%" }
+
+warn:
+  enabled: false
+  color: "#FFFF33"
+  title:
+    text: "Player Warned (#%id%)"
+  fields:
+    "1": { inline: true, name: "Player", value: "%player%" }
+    "2": { inline: true, name: "Staff", value: "%staff%" }
+    "3": { inline: false, name: "Reason", value: "%reason%" }
+
+unban:
+  enabled: false
+  color: "#33FF33"
+  title:
+    text: "Player Unbanned"
+  fields:
+    "1": { inline: true, name: "Player", value: "%player%" }
+    "2": { inline: true, name: "Staff", value: "%staff%" }
+    "3": { inline: false, name: "Reason", value: "%reason%" }
+
+unmute:
+  enabled: false
+  color: "#33FF33"
+  title:
+    text: "Player Unmuted"
+  fields:
+    "1": { inline: true, name: "Player", value: "%player%" }
+    "2": { inline: true, name: "Staff", value: "%staff%" }
+    "3": { inline: false, name: "Reason", value: "%reason%" }
+
+report:
+  enabled: false
+  color: "#00DDFF"
+  title:
+    text: "New Player Report"
+  fields:
+    "1": { inline: true, name: "Reporter", value: "%reporter%" }
+    "2": { inline: true, name: "Target", value: "%player%" }
+    "3": { inline: false, name: "Reason", value: "%reason%" }
+
+freeze:
+  enabled: false
+  color: "#00AAFF"
+  title:
+    text: "Player Frozen"
+  fields:
+    "1": { inline: true, name: "Player", value: "%player%" }
+    "2": { inline: true, name: "Staff", value: "%staff%" }
+
+rank-change:
+  enabled: false
+  color: "#00DDFF"
+  title:
+    text: "Staff Rank Updated"
+  fields:
+    "1": { inline: true, name: "Player", value: "%player%" }
+    "2": { inline: true, name: "Rank", value: "%rank%" }
+    "3": { inline: true, name: "By", value: "%staff%" }

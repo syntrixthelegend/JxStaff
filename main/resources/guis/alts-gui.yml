@@ -1,0 +1,12 @@
+title: "&0Alts: %target%"
+rows: 4
+
+filler:
+  slot: ["0-8", "27-35"]
+  material: "GRAY_STAINED_GLASS_PANE"
+  name: " "
+
+close:
+  slot: 31
+  material: "BARRIER"
+  name: "&#FF3333&lClose"

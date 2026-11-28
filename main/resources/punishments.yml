@@ -1,0 +1,47 @@
+default-reasons:
+  ban: "Breaking server rules"
+  ipban: "Severe rule violation"
+  mute: "Disrespect / Chat abuse"
+  kick: "Kicked by staff"
+  warn: "Warning issued by staff"
+
+muted-blocked-commands:
+  - "msg"
+  - "tell"
+  - "w"
+  - "whisper"
+  - "r"
+  - "reply"
+  - "me"
+  - "say"
+
+# Auto-escalation on active warnings (LiteBans+ style)
+warn-escalation:
+  enabled: true
+  actions:
+    "3": "tempmute -s %player% 1h Reached 3 warnings"
+    "5": "tempban -s %player% 3d Reached 5 warnings"
+    "7": "ban -s %player% Reached 7 warnings"
+
+screens:
+  ban:
+    - "&#FF3333&lYOU ARE BANNED"
+    - " "
+    - "&7Reason: &f%reason%"
+    - "&7Staff: &f%staff%"
+    - "&7Duration: &f%duration%"
+    - "&7ID: &f#%id%"
+  ipban:
+    - "&#FF3333&lYOUR IP IS BANNED"
+    - " "
+    - "&7Reason: &f%reason%"
+    - "&7Staff: &f%staff%"
+    - "&7Duration: &f%duration%"
+    - "&7ID: &f#%id%"
+  kick:
+    - "&#FF5555&lYOU WERE KICKED"
+    - " "
+    - "&7Reason: &f%reason%"
+    - "&7Staff: &f%staff%"
+
+version: 1

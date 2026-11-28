@@ -1,0 +1,96 @@
+title: "&0Punish: %target%"
+rows: 4
+
+filler:
+  slot: ["0-35"]
+  material: "GRAY_STAINED_GLASS_PANE"
+  name: " "
+
+presets:
+  cheating-30d:
+    slot: 10
+    material: "DIAMOND_SWORD"
+    name: "&#FF3333&lCheating / Hacked Client"
+    lore:
+      - "&7Duration: &f30 Days"
+      - "&7Type: &cTempBan"
+      - " "
+      - "&#FF3333Click &7» &fExecute Ban"
+    command: "tempban %target% 30d Unfair Advantage / Cheating"
+
+  xray-14d:
+    slot: 11
+    material: "DIAMOND_ORE"
+    name: "&#FF5555&lX-Ray / Cavefinder"
+    lore:
+      - "&7Duration: &f14 Days"
+      - "&7Type: &cTempBan"
+      - " "
+      - "&#FF5555Click &7» &fExecute Ban"
+    command: "tempban %target% 14d X-Ray"
+
+  toxicity-1h:
+    slot: 12
+    material: "PAPER"
+    name: "&#FFAA00&lToxicity / Disrespect"
+    lore:
+      - "&7Duration: &f1 Hour"
+      - "&7Type: &6TempMute"
+      - " "
+      - "&#FFAA00Click &7» &fExecute Mute"
+    command: "tempmute %target% 1h Toxicity / Disrespect"
+
+  spam-30m:
+    slot: 13
+    material: "FEATHER"
+    name: "&#FFFF33&lSpam / Flood"
+    lore:
+      - "&7Duration: &f30 Minutes"
+      - "&7Type: &6TempMute"
+      - " "
+      - "&#FFFF33Click &7» &fExecute Mute"
+    command: "tempmute %target% 30m Spamming"
+
+  griefing-7d:
+    slot: 14
+    material: "TNT"
+    name: "&#FF4444&lGriefing"
+    lore:
+      - "&7Duration: &f7 Days"
+      - "&7Type: &cTempBan"
+      - " "
+      - "&#FF4444Click &7» &fExecute Ban"
+    command: "tempban %target% 7d Griefing"
+
+  warn-rule:
+    slot: 15
+    material: "GOLD_NUGGET"
+    name: "&#FFFF55&lIssue Warning"
+    lore:
+      - "&7Type: &eWarning"
+      - " "
+      - "&#FFFF55Click &7» &fIssue Warn"
+    command: "warn %target% Rule Violation"
+
+  perm-ban:
+    slot: 16
+    material: "BARRIER"
+    name: "&#AA0000&lPermanent Ban"
+    lore:
+      - "&7Duration: &cPermanent"
+      - "&7Type: &4Ban"
+      - " "
+      - "&#AA0000Click &7» &fPermanent Ban"
+    command: "ban %target% Severe Rule Violation"
+
+  history-btn:
+    slot: 30
+    material: "BOOK"
+    name: "&#00DDFF&lView History"
+    action: "history"
+
+  alts-btn:
+    slot: 32
+    material: "PLAYER_HEAD"
+    name: "&#00DDFF&lCheck Alts"
+    action: "alts"

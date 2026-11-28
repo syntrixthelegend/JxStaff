@@ -1,0 +1,37 @@
+no-permission: "&#FF3333You don't have permission to do that!"
+player-only: "&#FF3333Only players can run this command!"
+player-not-found: "&#FF3333Player &f%player% &#FF3333was not found!"
+exempt: "&#FF3333You cannot punish or freeze &f%player%&#FF3333!"
+reloaded: "&#33FF33JxStaff configurations reloaded!"
+
+staffmode-on: "&#33FF33Staff mode enabled."
+staffmode-off: "&#FFAA00Staff mode disabled. Inventory restored."
+vanish-on: "&#33FF33You are now vanished."
+vanish-off: "&#FFAA00You are no longer vanished."
+frozen-staff: "&#00DDFFYou froze &f%player%&#00DDFF."
+unfrozen-staff: "&#33FF33You unfroze &f%player%&#33FF33."
+frozen-target: "&#FF3333You have been frozen by &f%staff%&#FF3333! Do not log out."
+unfrozen-target: "&#33FF33You have been unfrozen."
+frozen-blocked: "&#FF3333You cannot do that while frozen!"
+
+muted-chat: "&#FF3333You are muted for &f%duration%&#FF3333! Reason: &f%reason%"
+warn-target: "&#FFAA00You were warned by &f%staff%&#FFAA00! Reason: &f%reason%"
+
+broadcast:
+  ban: "&8[&#FF3333Ban&8] &f%player% &7was banned by &f%staff% &7(&f%duration%&7) &8- &f%reason%"
+  mute: "&8[&#FFAA00Mute&8] &f%player% &7was muted by &f%staff% &7(&f%duration%&7) &8- &f%reason%"
+  kick: "&8[&#FF6600Kick&8] &f%player% &7was kicked by &f%staff% &8- &f%reason%"
+  warn: "&8[&#FFFF33Warn&8] &f%player% &7was warned by &f%staff% &8- &f%reason%"
+  unban: "&8[&#33FF33Unban&8] &f%player% &7was unbanned by &f%staff% &8- &f%reason%"
+  unmute: "&8[&#33FF33Unmute&8] &f%player% &7was unmuted by &f%staff% &8- &f%reason%"
+  silent-prefix: "&7[Silent] "
+
+report-sent: "&#33FF33Your report against &f%player% &#33FF33has been sent to online staff!"
+report-cooldown: "&#FF3333Please wait before submitting another report!"
+report-notify: "&8[&#00DDFFReport&8] &f%reporter% &7reported &f%player% &7for: &f%reason%"
+
+permanent: "Permanent"
+
+rank-assigned: "&#33FF33Assigned staff rank &f%rank% &#33FF33to &f%player%&#33FF33!"
+rank-removed: "&#FFAA00Removed staff rank from &f%player%&#FFAA00."
+rank-received: "&#00DDFFYou have been assigned the &f%rank% &#00DDFFstaff rank by &f%staff%&#00DDFF!"

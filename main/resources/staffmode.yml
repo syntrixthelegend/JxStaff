@@ -1,0 +1,37 @@
+hotbar:
+  freeze:
+    slot: 0
+    material: "PACKED_ICE"
+    name: "&#00DDFF&lFreeze Tool"
+    lore:
+      - "&7Right-click a player to freeze/unfreeze"
+  inspect:
+    slot: 1
+    material: "BOOK"
+    name: "&#FFAA00&lInspect Inventory"
+    lore:
+      - "&7Right-click a player to open /invsee"
+  punish:
+    slot: 2
+    material: "IRON_AXE"
+    name: "&#FF3333&lPunish Tool"
+    lore:
+      - "&7Right-click a player to open /punish"
+  reports:
+    slot: 4
+    material: "CHEST"
+    name: "&#33FF33&lReports GUI"
+    lore:
+      - "&7Right-click to view open reports"
+  random-tp:
+    slot: 7
+    material: "COMPASS"
+    name: "&#AAFFFF&lRandom Teleport"
+    lore:
+      - "&7Right-click to teleport to a random player"
+  vanish:
+    slot: 8
+    material: "LIME_DYE"
+    name: "&#33FF33&lToggle Vanish"
+    lore:
+      - "&7Right-click to toggle vanish"

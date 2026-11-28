@@ -1,0 +1,239 @@
+name: JxStaff
+version: '1.0.0'
+main: dev.jxstaff.JxStaff
+api-version: '1.19'
+folia-supported: true
+authors: [Joban, Alex]
+description: Lightweight Folia-supported Staff & Punishment Suite with LiteBans parity+, AxAuctions-style GUIs, and Discord Webhooks.
+libraries:
+  - com.zaxxer:HikariCP:5.1.0
+  - com.h2database:h2:2.2.224
+  - org.xerial:sqlite-jdbc:3.45.1.0
+  - com.mysql:mysql-connector-j:8.3.0
+  - redis.clients:jedis:5.1.2
+softdepend:
+  - PlaceholderAPI
+  - LuckPerms
+  - JxChat
+
+commands:
+  jxstaff:
+    description: Main JxStaff admin command
+    usage: /jxstaff <reload|help>
+    aliases: [jstaff]
+  staffmode:
+    description: Toggle staff mode
+    usage: /staffmode
+    aliases: [sm]
+  vanish:
+    description: Toggle vanish
+    usage: /vanish
+    aliases: [v]
+  freeze:
+    description: Freeze or unfreeze a player
+    usage: /freeze <player>
+    aliases: [ss, screenshare]
+  invsee:
+    description: Inspect and edit a player's inventory
+    usage: /invsee <player>
+  ecsee:
+    description: Inspect and edit a player's enderchest
+    usage: /ecsee <player>
+    aliases: [endersee]
+  report:
+    description: Report a player to staff
+    usage: /report <player> <reason>
+  reports:
+    description: Open the staff reports GUI
+    usage: /reports
+  punish:
+    description: Open the interactive punishment GUI for a player
+    usage: /punish <player>
+  ban:
+    description: Ban a player (permanent or timed)
+    usage: /ban [-s] <player> [duration] [reason]
+  tempban:
+    description: Temporarily ban a player
+    usage: /tempban [-s] <player> <duration> [reason]
+  ipban:
+    description: IP-ban a player or IP address
+    usage: /ipban [-s] <player|ip> [duration] [reason]
+    aliases: [banip, tempipban]
+  mute:
+    description: Mute a player (permanent or timed)
+    usage: /mute [-s] <player> [duration] [reason]
+  tempmute:
+    description: Temporarily mute a player
+    usage: /tempmute [-s] <player> <duration> [reason]
+  ipmute:
+    description: IP-mute a player or IP address
+    usage: /ipmute [-s] <player|ip> [duration] [reason]
+  kick:
+    description: Kick a player from the server
+    usage: /kick [-s] <player> [reason]
+  warn:
+    description: Warn a player (triggers auto-escalation if configured)
+    usage: /warn [-s] <player> [reason]
+  unban:
+    description: Unban a player or IP
+    usage: /unban [-s] <player|ip> [reason]
+  unmute:
+    description: Unmute a player
+    usage: /unmute [-s] <player> [reason]
+  unwarn:
+    description: Remove a warning by ID or latest for player
+    usage: /unwarn <id|player>
+  history:
+    description: View a player's punishment history GUI
+    usage: /history <player>
+  checkban:
+    description: Check if a player is banned
+    usage: /checkban <player>
+  checkmute:
+    description: Check if a player is muted
+    usage: /checkmute <player>
+  alts:
+    description: Check alt accounts sharing an IP
+    usage: /alts <player>
+    aliases: [dupeip]
+  note:
+    description: Manage staff notes on a player
+    usage: /note <player> <add|list|remove> [text|id]
+  staffrollback:
+    description: Rollback punishments issued by a staff member
+    usage: /staffrollback <staff> <duration>
+
+  staffrank:
+    description: Assign or remove a staff rank in LuckPerms
+    usage: /staffrank <player> <helper|jrmod|mod|srmod|jradmin|none>
+  helper:
+    description: Assign Helper staff rank and LuckPerms permissions
+    usage: /helper <player>
+  jrmod:
+    description: Assign JrMod staff rank and LuckPerms permissions
+    usage: /jrmod <player>
+  mod:
+    description: Assign Mod staff rank and LuckPerms permissions
+    usage: /mod <player>
+  srmod:
+    description: Assign SrMod staff rank and LuckPerms permissions
+    usage: /srmod <player>
+  jradmin:
+    description: Assign JrAdmin staff rank and LuckPerms permissions
+    usage: /jradmin <player>
+
+permissions:
+  jxstaff.admin:
+    description: Full JxStaff admin access
+    default: op
+  jxstaff.staffmode:
+    description: Toggle staff mode
+    default: op
+  jxstaff.vanish:
+    description: Toggle vanish
+    default: op
+  jxstaff.vanish.see:
+    description: See vanished staff
+    default: op
+  jxstaff.freeze:
+    description: Freeze players
+    default: op
+  jxstaff.freeze.bypass:
+    description: Cannot be frozen
+    default: op
+  jxstaff.invsee:
+    description: View/edit player inventories
+    default: op
+  jxstaff.ecsee:
+    description: View/edit player enderchests
+    default: op
+  jxstaff.report:
+    description: Submit player reports
+    default: true
+  jxstaff.reports:
+    description: View and manage reports GUI
+    default: op
+  jxstaff.punish:
+    description: Open /punish GUI
+    default: op
+  jxstaff.ban:
+    description: Ban players
+    default: op
+  jxstaff.tempban:
+    description: Tempban players
+    default: op
+  jxstaff.ipban:
+    description: IP-ban players
+    default: op
+  jxstaff.mute:
+    description: Mute players
+    default: op
+  jxstaff.tempmute:
+    description: Tempmute players
+    default: op
+  jxstaff.ipmute:
+    description: IP-mute players
+    default: op
+  jxstaff.kick:
+    description: Kick players
+    default: op
+  jxstaff.warn:
+    description: Warn players
+    default: op
+  jxstaff.unban:
+    description: Unban players
+    default: op
+  jxstaff.unmute:
+    description: Unmute players
+    default: op
+  jxstaff.unwarn:
+    description: Remove warnings
+    default: op
+  jxstaff.history:
+    description: View punishment history
+    default: op
+  jxstaff.history.revoke:
+    description: Revoke active punishments from history GUI
+    default: op
+  jxstaff.checkban:
+    description: Check ban status
+    default: op
+  jxstaff.checkmute:
+    description: Check mute status
+    default: op
+  jxstaff.alts:
+    description: Check alt accounts
+    default: op
+  jxstaff.note:
+    description: Manage staff notes
+    default: op
+  jxstaff.rollback:
+    description: Rollback staff punishments
+    default: op
+  jxstaff.notify:
+    description: Receive silent punishment and report alerts
+    default: op
+  jxstaff.exempt:
+    description: Exempt from punishments
+    default: op
+  jxstaff.setupranks:
+    description: Auto-create staff groups and permissions in LuckPerms
+    default: op
+  jxstaff.rank.helper:
+    description: Assign Helper rank
+    default: op
+  jxstaff.rank.jrmod:
+    description: Assign JrMod rank
+    default: op
+  jxstaff.rank.mod:
+    description: Assign Mod rank
+    default: op
+  jxstaff.rank.srmod:
+    description: Assign SrMod rank
+    default: op
+  jxstaff.rank.jradmin:
+    description: Assign JrAdmin rank
+    default: op
+  jxstaff.rank.none:
+    description: Remove staff rank
+    default: op

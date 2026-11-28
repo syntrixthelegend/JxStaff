@@ -1,0 +1,41 @@
+prefix: "<gradient:#FF4444:#FF8800><b>JxStaff</b></gradient> &7» "
+server-name: "survival"
+
+database:
+  # Supported: h2, sqlite, mysql
+  type: "h2"
+  prefix: "jxstaff"
+  address: "127.0.0.1"
+  port: 3306
+  database: "minecraft"
+  username: "root"
+  password: ""
+  pool:
+    maximum-pool-size: 10
+    minimum-idle: 5
+    maximum-lifetime: 1800000
+    keepalive-time: 60000
+    connection-timeout: 5000
+
+multi-server-sync:
+  # Modes: disabled, sql, redis
+  mode: "disabled"
+  channel-name: "jxstaff:sync"
+  sql-poll-interval-ticks: 40
+  redis:
+    address: "127.0.0.1"
+    port: 6379
+    username: ""
+    password: ""
+
+date-format: "yyyy/MM/dd HH:mm:ss"
+
+freeze:
+  on-logout-command: "ban -s %player% 30d Logged out while frozen!"
+  title: "&#FF3333&lYOU ARE FROZEN"
+  subtitle: "&fDo not log out! Join Discord for screenshare."
+
+report:
+  cooldown-seconds: 60
+
+version: 1
